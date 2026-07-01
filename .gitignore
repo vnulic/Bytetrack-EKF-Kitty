@@ -1,0 +1,39 @@
+# large data / binaries (regenerable or externally sourced)
+# KITTI images + labels (~15 GB) - download separately
+datasets/
+# YOLOX weights (~69 MB) - download separately
+weights/*.pth
+# rendered tracking / comparison videos
+*.mp4
+*.avi
+
+# regenerable pipeline artifacts
+# cached YOLOX detections (regenerate: tuning/cache_detections.py)
+output/det_cache/
+# TrackEval GT copy + per-config tracker files (regenerated on eval)
+output/trackeval/
+# harness-validation scratch files
+output/_val_*.txt
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# upstream ByteTrack demo media (not needed for this project; get from upstream)
+ByteTrack/assets/
+ByteTrack/videos/
+*.gif
+
+# TrackEval runtime noise
+TrackEval/error_log.txt
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Kept intentionally: docs/, tuning/*.py, ByteTrack/ source (incl. ekf.py),
+# output/tuning/*.{csv,json}, output/kitti_analysis/*.json, output/*.txt

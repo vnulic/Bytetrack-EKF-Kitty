@@ -1,0 +1,31 @@
+Injected CTRVExtendedKalmanFilter (shared_kalman + tracker kalman); freeze index 7->8 (vh).
+Running CTRV on seq 0001: 447 frames
+
+frame    1/447  tracks= 4  max|state|=1007.1  maxTr(P)=1.3e+03  min_h=50.0  max|v|=0.0  max|w|=0.000
+frame   50/447  tracks= 4  max|state|=2174.1  maxTr(P)=2.8e+07  min_h=23.4  max|v|=59.5  max|w|=0.623
+frame  100/447  tracks= 5  max|state|=2174.1  maxTr(P)=4.0e+07  min_h=23.1  max|v|=62.2  max|w|=5.556
+frame  150/447  tracks= 3  max|state|=2195.4  maxTr(P)=1.3e+08  min_h=23.1  max|v|=62.4  max|w|=5.796
+frame  200/447  tracks= 2  max|state|=2195.4  maxTr(P)=1.3e+08  min_h=23.1  max|v|=62.4  max|w|=5.796
+frame  250/447  tracks= 4  max|state|=2195.4  maxTr(P)=1.3e+08  min_h=23.1  max|v|=77.6  max|w|=5.796
+frame  300/447  tracks= 6  max|state|=2451.9  maxTr(P)=1.3e+08  min_h=21.2  max|v|=77.6  max|w|=5.796
+frame  350/447  tracks= 2  max|state|=2451.9  maxTr(P)=1.3e+08  min_h=17.5  max|v|=77.6  max|w|=5.796
+frame  400/447  tracks= 2  max|state|=2451.9  maxTr(P)=1.3e+08  min_h=17.5  max|v|=77.6  max|w|=5.796
+
+==================================================================
+MILESTONE 2.2 — CTRV INTEGRATION RUN (seq 0001)
+==================================================================
+Frames processed       : 447/447
+Runtime exceptions     : NONE
+Non-finite (NaN/Inf)    : 0
+Unique track IDs        : 92   max concurrent 10
+Track entries (rows)    : 1838
+max |state component|   : 2451.94   (explosion if >>1e4)
+max trace(covariance)   : 1.323e+08
+min predicted height h  : 17.53   (degenerate if <=0)
+max |v| (px/frame)      : 77.60
+max |omega| (rad/frame) : 5.7956
+unreasonable boxes      : 0  first=None
+tracker time            : 1471 ms over 447 frames
+
+VERDICT: STABLE RUN
+==================================================================
